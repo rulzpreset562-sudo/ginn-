@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prank Teks</title>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      background: black;
+      color: lime;
+      font-family: monospace;
+      white-space: pre-line;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div id="text"></div>
+  <script>
+    let teks = [
+      "She said careful you' lose it 🌟🫂",
+      "but girl im only human",
+      "and i know there's a blade",
+      " where your heart is🎵",
+      " and you know how to use it🎶"
+      " and you can take my flesh if you want girl🤍"
+    "but baby dont abuse it "
+    "thede voices in my head ( screaming run now !!) 🥹"
+    " im praying that they're human"
+    ];
+    let i = 0;
+    function tampil() {
+      if (i < teks.length) {
+        document.getElementById("text").innerHTML += teks[i] + "\\n";
+        i++;
+        setTimeout(tampil, 1500); 
+      }
+    }
+    tampil();
+  </script>
+</body>
+</html>
